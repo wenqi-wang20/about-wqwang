@@ -151,7 +151,7 @@ span.highlight {
   background-color: #ffffd0;
 }
 
-/* ---------- Gallery + video games previews (index.html, driven by home-preview.js) ---------- */
+/* ---------- Gallery + video games preview (index.html, driven by home-preview.js) ---------- */
 
 /* Without JavaScript the preview stays hidden; the gallery link in Miscellanea still works. */
 .pv-hint,
@@ -198,11 +198,6 @@ span.highlight {
   pointer-events: none;
 }
 
-/* A hint waiting for the preview before it to open */
-.js .pv-hint.is-queued {
-  display: none;
-}
-
 .pv-hint-pill {
   position: relative;
   display: inline-flex;
@@ -237,6 +232,12 @@ span.highlight {
 
 .pv-hint-pill > * {
   position: relative;
+}
+
+/* On narrow screens the label wraps: keep the two lines even */
+.pv-hint-label {
+  text-align: center;
+  text-wrap: balance;
 }
 
 .pv-hint.is-visible .pv-hint-pill {
@@ -473,7 +474,11 @@ span.highlight {
   background: #1772d0;
 }
 
-/* Video games: the Exophase gamercard, linked to the profile */
+/* Video games, under the photos: the Exophase gamercard, linked to the profile */
+.gv-head {
+  margin-top: 28px;
+}
+
 .gv-card {
   display: block;
   width: fit-content;
@@ -505,15 +510,15 @@ span.highlight {
 
 /* If the gamercard can't be loaded, a plain link takes its place */
 .gv-fallback,
-.is-broken .gv-card img {
+.gv-card.is-broken img {
   display: none;
 }
 
-.is-broken .gv-card {
+.gv-card.is-broken {
   box-shadow: none;
 }
 
-.is-broken .gv-fallback {
+.gv-card.is-broken .gv-fallback {
   display: block;
   padding: 8px 20px;
   font-size: 16px;

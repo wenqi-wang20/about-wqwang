@@ -374,16 +374,16 @@
 
           </tbody></table>
 
-          <!-- Gallery preview: hidden until the reader scrolls past the bottom of the page (see home-preview.js). -->
+          <!-- Gallery + video games preview: hidden until the reader scrolls past the bottom of the page (see home-preview.js). -->
           <div class="pv-hint" id="pv-hint" role="button" tabindex="0" aria-controls="photo-preview" aria-expanded="false">
             <span class="pv-hint-pill">
               <svg class="pv-hint-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
-              <span class="pv-hint-label">Scroll to preview gallery</span>
+              <span class="pv-hint-label">Scroll to preview gallery and video games</span>
             </span>
             <svg class="pv-hint-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l6 6 6-6"/><path d="M6 12l6 6 6-6"/></svg>
           </div>
 
-          <section class="pv" id="photo-preview" aria-label="Gallery preview">
+          <section class="pv" id="photo-preview" aria-label="Gallery and video games preview">
             <div class="pv-inner">
               <div class="pv-body">
                 <div class="pv-head">
@@ -436,29 +436,14 @@
                 </div>
                 <p class="pv-caption" aria-live="polite"></p>
                 <div class="pv-dots"></div>
-              </div>
-            </div>
-          </section>
 
-          <!-- Video games: its hint appears once the gallery preview is open; scrolling on shows the Exophase gamercard. -->
-          <div class="pv-hint is-queued" id="gv-hint" role="button" tabindex="0" aria-controls="game-preview" aria-expanded="false">
-            <span class="pv-hint-pill">
-              <svg class="pv-hint-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 7h9a4.5 4.5 0 0 1 4.4 3.6l1 5a2.6 2.6 0 0 1-4.6 2.1L15.5 16h-7l-1.8 1.7a2.6 2.6 0 0 1-4.6-2.1l1-5A4.5 4.5 0 0 1 7.5 7z"/><path d="M8 10v3.5M6.25 11.75h3.5"/><circle cx="15.5" cy="11" r=".6"/><circle cx="17.5" cy="13" r=".6"/></svg>
-              <span class="pv-hint-label">Scroll to see my video games</span>
-            </span>
-            <svg class="pv-hint-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l6 6 6-6"/><path d="M6 12l6 6 6-6"/></svg>
-          </div>
-
-          <section class="pv" id="game-preview" aria-label="Video games">
-            <div class="pv-inner">
-              <div class="pv-body">
-                <div class="pv-head">
+                <div class="pv-head gv-head">
                   <h2>Video Games</h2>
                   <a class="pv-all" href="https://www.exophase.com/user/tedwang/">My Exophase profile &rarr;</a>
                 </div>
-                <!-- Exophase gamercard (Steam, PlayStation and Nintendo, updated by Exophase). -->
+                <!-- Exophase gamercard (generated and kept up to date by Exophase). -->
                 <a class="gv-card" href="https://www.exophase.com/user/tedwang/">
-                  <img data-src="https://card.exophase.com/2/0/344044.png?1797723718" alt="Exophase gamercard: my recently played games on Steam, PlayStation and Nintendo Switch">
+                  <img data-src="https://card.exophase.com/2/0/344044.png?1797723718" alt="My Exophase gamercard: recently played games and stats">
                   <span class="gv-fallback">See the games I play on Exophase &rarr;</span>
                 </a>
               </div>
