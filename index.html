@@ -11,7 +11,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="home-preview.js" defer></script>
   </head>
 
   <body>
@@ -25,7 +26,7 @@
                   Wenqi Wang (王文琦)
                 </p>
                 <p>
-                  Hello! I am a Ph.D. student in Computer Science at Boston University, where I am fortunate to be advised by <a href="http://boqinggong.info/">Prof. Boqing Gong</a>.
+                  Hello! I am a Ph.D. student in Computer Science at Boston University, where I am fortunate to be advised by Professors <a href="http://boqinggong.info/">Boqing Gong</a> and <a href="https://ai.bu.edu/ksaenko.html">Kate Saenko</a>.
                 </p>
                 <p>
                   I completed my Bachelor's degree in Computer Science and Technology at Tsinghua University. My research focuses on computer vision, with a particular interest in vision-language foundation models and their
@@ -48,7 +49,7 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
               <tr>
               <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Research</h2>
+                <h2>Selected Research</h2>
                 <!-- <p>
                   I'm interested in computer vision, deep learning, generative AI, and image processing. Most of my research is about inferring the physical world (shape, motion, color, light, etc) from images, usually with radiance fields. Some papers are <span class="highlight">highlighted</span>.
                 </p> -->
@@ -57,6 +58,70 @@
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+
+    <tr>
+      <td style="padding:20px;width:40%;vertical-align:middle;text-align:center">
+        <img src='images/papers/roboprm/roboprm.png' alt="RoboPRM overview" style="width:100%;max-width:100%;height:auto;">
+      </td>
+      <td class="paper" style="padding:20px;width:60%;vertical-align:middle">
+        <a href="https://arxiv.org/abs/2612.23627">
+          <span class="papertitle">Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering</span>
+        </a>
+        <br>
+        <strong>Wenqi Wang</strong>,
+        <a href="https://bragilee.github.io/">Runze Li</a>,
+        <a href="https://sergioarnaud.com/">Sergio Arnaud</a>,
+        <a href="https://1yuwen.github.io/">Yuwen Tan</a>,
+        <a href="https://yunhan-zhao.github.io/">Yunhan Zhao</a>,
+        <a href="https://research.google/people/106001/">Yilin Wang</a>,
+        <a href="https://fmeier.github.io/">Franziska Meier</a>,
+        <a href="https://www.linkedin.com/in/yuchiliu/">Yuchi Liu</a>,
+        <a href="https://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
+        <a href="http://boqinggong.info/">Boqing Gong</a>
+        <br>
+        <br>
+        <em>arXiv</em>, 2026
+        <br>
+        <a href="https://arxiv.org/abs/2612.23627">arXiv</a>
+        <p></p>
+        <p>
+          We identify a granularity mismatch between global progress estimation and local candidate ranking in test-time steering,
+          and propose RoboPRM, which learns from counterfactual rollouts to rank candidates and improves the closed-loop success of generative robot policies.
+        </p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:20px;width:40%;vertical-align:middle;text-align:center">
+        <img src='images/papers/pano3d/pano3d.jpg' alt="Pano3D overview" style="width:100%;max-width:100%;height:auto;">
+      </td>
+      <td class="paper" style="padding:20px;width:60%;vertical-align:middle">
+        <a href="https://pano3d-video.github.io/">
+          <span class="papertitle">A 3D-Driven Framework for Moving-Camera Perspective-to-360&deg; Video Generation</span>
+        </a>
+        <br>
+        <a href="https://mikewakeham.github.io/">Michael Wakeham</a>,
+        <a href="https://mrinmoy.dev/">Mrinmoy Kumar Das</a>,
+        <strong>Wenqi Wang</strong>,
+        <a href="https://ayushtewari.com/">Ayush Tewari</a>,
+        <a href="http://boqinggong.info/">Boqing Gong</a>,
+        <a href="https://deeptigp.github.io/">Deepti Ghadiyaram</a>
+        <br>
+        <br>
+        <em>WACV</em>, 2027
+        <br>
+        <a href="https://pano3d-video.github.io/">project page</a>
+        /
+        <a href="https://github.com/mikewakeham/pano3d-video">code</a>
+        /
+        <a href="https://arxiv.org/abs/2610.25395">arXiv</a>
+        <p></p>
+        <p>
+          A modular framework that turns moving-camera perspective videos into 360&deg; videos by reconstructing the observed scene in 3D
+          and lifting panoramic outpainting into the shared 3D scene, without any panoramic-video training.
+        </p>
+      </td>
+    </tr>
 
     <tr>
       <td style="padding:20px;width:40%;vertical-align:middle;text-align:center">
@@ -269,8 +334,8 @@
         <td style="padding:20px;width:85%;vertical-align:middle">
           <p>
             <strong>Boston University</strong>, Boston, MA<br>
-            Ph.D. in Computer Science, 2024 - Present<br>
-            Advisor: Prof. Boqing Gong
+            Ph.D. in Computer Science, 2024 - Present
+            <!-- <br>Advisor: Prof. Boqing Gong -->
           </p>
         </td>
       </tr>
@@ -300,13 +365,106 @@
       <td width="100%" valign="center">
         <ul>
           <li>I enjoy photography in my spare time. Check out my <a href="gallery.html">gallery</a>!</li>
+          <li>I really enjoy <a href="https://www.exophase.com/user/tedwang/">video games</a>.</li>
           <li>I have served as reviewer for various conferences and journals including CVPR, ICCV.</li>
         </ul>
       </td>
     </tr>
             
-            
+
           </tbody></table>
+
+          <!-- Gallery preview: hidden until the reader scrolls past the bottom of the page (see home-preview.js). -->
+          <div class="pv-hint" id="pv-hint" role="button" tabindex="0" aria-controls="photo-preview" aria-expanded="false">
+            <span class="pv-hint-pill">
+              <svg class="pv-hint-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
+              <span class="pv-hint-label">Scroll to preview gallery</span>
+            </span>
+            <svg class="pv-hint-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l6 6 6-6"/><path d="M6 12l6 6 6-6"/></svg>
+          </div>
+
+          <section class="pv" id="photo-preview" aria-label="Gallery preview">
+            <div class="pv-inner">
+              <div class="pv-body">
+                <div class="pv-head">
+                  <h2>Gallery Preview</h2>
+                  <a class="pv-all" href="gallery.html">View full gallery &rarr;</a>
+                </div>
+                <div class="pv-viewer">
+                  <div class="pv-stage" tabindex="0" aria-roledescription="carousel" aria-label="Photos: drag, or use the arrow keys, to browse">
+                    <!-- To add a photo: save an ~800px-tall copy in images/preview/, then add a figure here.
+                         width/height = the copy's pixel size; data-full = the original shown when the photo is clicked. -->
+                    <figure class="pv-card" data-full="images/gallery/roadtrip/Snapseed%204.JPG" data-album="Road Trip Adventure" data-date="June 2025" data-href="events/roadtrip.html">
+                      <img data-src="images/preview/roadtrip-grand-canyon.jpg" width="1198" height="800" alt="Photo from Road Trip Adventure">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/bostonsnow/paramount.jpg" data-album="Boston Snow Days" data-date="January 2026" data-href="events/bostonsnow.html">
+                      <img data-src="images/preview/bostonsnow-paramount.jpg" width="534" height="800" alt="Photo from Boston Snow Days">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/hawaii/DSC_8268.jpg" data-album="Hawaii Paradise" data-date="December 2025" data-href="events/Hawaii.html">
+                      <img data-src="images/preview/hawaii-8268.jpg" width="1198" height="800" alt="Photo from Hawaii Paradise">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/boston-spring/DSC_8701.jpg" data-album="Boston Spring" data-date="April 2026" data-href="events/bostonspring.html">
+                      <img data-src="images/preview/bostonspring-8701.jpg" width="1200" height="800" alt="Photo from Boston Spring">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/roadtrip/silver-river.jpg" data-album="Road Trip Adventure" data-date="June 2025" data-href="events/roadtrip.html">
+                      <img data-src="images/preview/roadtrip-silver-river.jpg" width="1199" height="800" alt="Photo from Road Trip Adventure">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/hawaii/DSC_8355.jpg" data-album="Hawaii Paradise" data-date="December 2025" data-href="events/Hawaii.html">
+                      <img data-src="images/preview/hawaii-8355.jpg" width="534" height="800" alt="Photo from Hawaii Paradise">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/vancouver/4.jpg" data-album="Vancouver Summer" data-date="June-August 2023" data-href="events/vancouver.html">
+                      <img data-src="images/preview/vancouver-4.jpg" width="1199" height="800" alt="Photo from Vancouver Summer">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/boston-spring/DSC_8764.jpg" data-album="Boston Spring" data-date="April 2026" data-href="events/bostonspring.html">
+                      <img data-src="images/preview/bostonspring-8764.jpg" width="533" height="800" alt="Photo from Boston Spring">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/roadtrip/DSC_7831%202.JPG" data-album="Road Trip Adventure" data-date="June 2025" data-href="events/roadtrip.html">
+                      <img data-src="images/preview/roadtrip-arch.jpg" width="1198" height="800" alt="Photo from Road Trip Adventure">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/bostonsnow/theatre.jpg" data-album="Boston Snow Days" data-date="January 2026" data-href="events/bostonsnow.html">
+                      <img data-src="images/preview/bostonsnow-theatre.jpg" width="534" height="800" alt="Photo from Boston Snow Days">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/hawaii/DSC_8480.jpg" data-album="Hawaii Paradise" data-date="December 2025" data-href="events/Hawaii.html">
+                      <img data-src="images/preview/hawaii-8480.jpg" width="1198" height="800" alt="Photo from Hawaii Paradise">
+                    </figure>
+                    <figure class="pv-card" data-full="images/gallery/roadtrip/IMG_0581.JPG" data-album="Road Trip Adventure" data-date="June 2025" data-href="events/roadtrip.html">
+                      <img data-src="images/preview/roadtrip-teton.jpg" width="1067" height="800" alt="Photo from Road Trip Adventure">
+                    </figure>
+                  </div>
+                  <button class="pv-nav pv-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+                  <button class="pv-nav pv-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+                </div>
+                <p class="pv-caption" aria-live="polite"></p>
+                <div class="pv-dots"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Video games: its hint appears once the gallery preview is open; scrolling on shows the Exophase gamercard. -->
+          <div class="pv-hint is-queued" id="gv-hint" role="button" tabindex="0" aria-controls="game-preview" aria-expanded="false">
+            <span class="pv-hint-pill">
+              <svg class="pv-hint-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 7h9a4.5 4.5 0 0 1 4.4 3.6l1 5a2.6 2.6 0 0 1-4.6 2.1L15.5 16h-7l-1.8 1.7a2.6 2.6 0 0 1-4.6-2.1l1-5A4.5 4.5 0 0 1 7.5 7z"/><path d="M8 10v3.5M6.25 11.75h3.5"/><circle cx="15.5" cy="11" r=".6"/><circle cx="17.5" cy="13" r=".6"/></svg>
+              <span class="pv-hint-label">Scroll to see my video games</span>
+            </span>
+            <svg class="pv-hint-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l6 6 6-6"/><path d="M6 12l6 6 6-6"/></svg>
+          </div>
+
+          <section class="pv" id="game-preview" aria-label="Video games">
+            <div class="pv-inner">
+              <div class="pv-body">
+                <div class="pv-head">
+                  <h2>Video Games</h2>
+                  <a class="pv-all" href="https://www.exophase.com/user/tedwang/">My Exophase profile &rarr;</a>
+                </div>
+                <!-- Exophase gamercard (Steam, PlayStation and Nintendo, updated by Exophase). -->
+                <a class="gv-card" href="https://www.exophase.com/user/tedwang/">
+                  <img data-src="https://card.exophase.com/2/0/344044.png?1797723718" alt="Exophase gamercard: my recently played games on Steam, PlayStation and Nintendo Switch">
+                  <span class="gv-fallback">See the games I play on Exophase &rarr;</span>
+                </a>
+              </div>
+            </div>
+          </section>
+
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:0px">
