@@ -151,6 +151,104 @@ span.highlight {
   background-color: #ffffd0;
 }
 
+/* ---------- Phones (index.html) ----------
+   The two-column rows get too narrow on a phone, so they are stacked instead.
+   !important is needed to beat the template's inline cell styles. */
+@media (max-width: 600px) {
+  /* Intro: photo on top, then name, bio and links at full width */
+  table.intro,
+  table.intro > tbody {
+    display: block;
+  }
+
+  tr.intro-row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  td.intro-photo {
+    order: -1;
+    width: auto !important;
+    max-width: none !important;
+    padding: 28px 0 0 !important;
+    text-align: center;
+  }
+
+  td.intro-photo img {
+    width: 46% !important;
+    max-width: 180px !important;
+  }
+
+  td.intro-text {
+    width: auto !important;
+    padding: 0 16px !important;
+  }
+
+  td.intro-text p {
+    line-height: 1.5;
+  }
+
+  /* Email / CV / ... links: wrap into two even lines, not one word alone */
+  td.intro-text p:last-child {
+    text-wrap: balance;
+  }
+
+  .name {
+    padding-top: 12px;
+    font-size: 32px;
+  }
+
+  /* Papers: figure at full width, text underneath */
+  td.paper-img,
+  td.paper {
+    display: block;
+    width: auto !important;
+  }
+
+  td.paper-img {
+    padding: 28px 16px 14px !important;
+  }
+
+  td.paper {
+    padding: 0 16px 8px !important;
+    line-height: 1.45;
+  }
+
+  /* Experience / Education: a fixed-size logo next to the text */
+  td.logo-cell {
+    width: 48px !important;
+    padding: 14px 6px 14px 16px !important;
+  }
+
+  td.logo-cell img {
+    width: 48px !important;
+  }
+
+  td.logo-cell + td {
+    width: auto !important;
+    padding: 14px 16px 14px 10px !important;
+    line-height: 1.4;
+  }
+
+  td.logo-cell + td p {
+    margin: 0;
+  }
+
+  /* Section headings and the Miscellanea list */
+  td:has(> h2) {
+    padding: 32px 16px 8px !important;
+  }
+
+  td.misc {
+    padding: 8px 16px;
+  }
+
+  td.misc ul {
+    padding-left: 20px;
+    line-height: 1.45;
+  }
+}
+
 /* ---------- Gallery + video games preview (index.html, driven by home-preview.js) ---------- */
 
 /* Without JavaScript the preview stays hidden; the gallery link in Miscellanea still works. */
